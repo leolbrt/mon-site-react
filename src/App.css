@@ -1,0 +1,122 @@
+:root {
+    color-scheme: light;
+    --fond: white;
+    --carte: #fff;
+    --text-color: #172541;
+}
+
+:root.dark {
+    color-scheme: dark;
+    --fond: #111827;
+    --carte:#1f2937;
+    --text-color: #f9fafb;
+}
+
+body {
+	background: var(--fond);
+	padding: 0;
+	margin: 0;
+	color: var(--text-color);
+	font-family: "arial";
+}
+
+.image {
+    width: 175px;
+    height: 30px;
+}
+
+#barre_fixe {
+	float: left;
+	position: fixed;
+	width: 250px;
+	min-width: 200px;
+    max-width: 300px;
+	height: 35%;
+	background-color: rgb(31, 31, 31);
+    text-align: center;
+	font-size: 1.2em;
+}
+
+.contentFrame {
+    position: static;
+    margin-left: 300px;
+    width: auto;
+    max-width: none;
+    overflow: visible;
+}
+
+input[name="search"] {
+    background-color: rgb(31, 31, 31);
+    color: white;
+	width: 50%;
+	padding: 5px;
+	margin: 10px 0;
+}
+
+h1 {
+	font-size: 3em;
+	text-align: center;
+	margin-top: 120px;
+	margin-right: 150px;
+}
+
+h2 {
+	font-size: 2em;
+	margin-left: 50px;
+}
+
+a:hover {
+	color: blue;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+  background: rgb(31, 31, 31);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-img {
+    width: 100%;
+    height: auto;
+}
+
+.card-content {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; 
+}
+
+.card-title {
+  margin: 0 0 10px 0;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid purple;
+    outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+    #barre_fixe {
+        position: static;
+        width: 100%;
+        max-width: none;
+        height: auto;
+    }
+
+    .contentFrame {
+        margin-left: 0;
+    }
+}
